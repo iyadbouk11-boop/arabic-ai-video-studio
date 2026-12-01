@@ -46,11 +46,6 @@ small{display:block;text-align:center;color:#9eabc4;margin-top:20px}
 
 <script>
 
-async function generate() {
-  const prompt = document.getElementById("prompt").value.trim();
-  const duration = document.getElementById("duration").value;
-  const ratio = document.getElementById("ratio").value;
-  const status = document.getElementById("status");
 
   if (!prompt) {
     status.textContent = "⚠️ اكتب وصف الفيديو أولاً";
